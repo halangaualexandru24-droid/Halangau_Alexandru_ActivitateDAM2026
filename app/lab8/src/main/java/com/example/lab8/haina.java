@@ -34,7 +34,7 @@ public class haina extends AppCompatActivity {
         linkuriImagini.add("https://intreumerase.ro/cdn/shop/files/poze_143.jpg");
         linkuriImagini.add("https://www.agrafa.ro/uploads/images/product/3/AGR07453-06_1.jpg");
         linkuriImagini.add("https://static.glami.ro/img/228x298be/580838243.jpg");
-        linkuriImagini.add("https://c.cdnmp.net/846916914/p/l/7/pardesiu-bej-cu-cordon-si-revere-din-stofa-groasa-elada~1207137.jpg\n");
+        linkuriImagini.add("https://c.cdnmp.net/846916914/p/l/7/pardesiu-bej-cu-cordon-si-revere-din-stofa-groasa-elada~1207137.jpg");
 
         Executor executor = Executors.newSingleThreadExecutor();
         Handler handler = new Handler(Looper.getMainLooper());
