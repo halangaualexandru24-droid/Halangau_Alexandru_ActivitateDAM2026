@@ -10,7 +10,11 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/app/lab8" />
+            <option value="$PROJECT_DIR$/app/preg" />
             <option value="$PROJECT_DIR$/app/seminar1" />
+            <option value="$PROJECT_DIR$/app/seminarlab4ex" />
+            <option value="$PROJECT_DIR$/seminar4" />
           </set>
         </option>
       </GradleProjectSettings>

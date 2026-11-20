@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">ActivitateDAM2026</string>
+    <string name="hint_id">ID Tableta</string>
+    <string name="hint_spatiu">Spatiu Memorie(GB)</string>
+    <string name="cb_sim">Sim</string>
+    <string name="btn_salveaza">Salveaza</string>
+    <string name="eroare_campuri">Acest camp este obligatoriu!</string>
+
+    <string-array name="model_tableta">
+        <item>Samsung</item>
+        <item>Apple</item>
+        <item>Lenovo</item>
+    </string-array>
+
 </resources>

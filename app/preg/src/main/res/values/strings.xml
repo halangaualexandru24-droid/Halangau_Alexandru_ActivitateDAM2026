@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">preg</string>
+    <string name="hint_id" />
+    <string name="hint_spatiu" />
+    <string name="cb_sim" />
+    <string name="btn_salveaza" />
+    <string name="eroare_gol" />
+    <string name="eroare_campuri" />
+</resources>

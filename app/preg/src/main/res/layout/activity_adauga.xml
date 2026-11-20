@@ -1,0 +1,43 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+    
+    <EditText
+        android:id="@+id/Halangau_Alexandru_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_id"
+        android:inputType="number" />
+
+    <Spinner
+        android:id="@+id/Halangau_Alexandru_model"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/model_tableta" />
+
+    <EditText
+        android:id="@+id/Halangau_Alexandru_spatiu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_spatiu"
+        android:inputType="number" />
+
+    <CheckBox
+        android:id="@+id/Halangau_Alexandru_sim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/cb_sim" />
+
+    <Button
+        android:id="@+id/Halangau_Alexandru_salveaza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_salveaza"
+        android:onClick="salveazaTableta"/>
+
+</LinearLayout>
+
+
